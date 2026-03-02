@@ -9,7 +9,7 @@ ft.TextField(
     hint_text="Ingresa tu nombre",
     value="",
     prefix_icon=ft.Icons.PERSON,
-    suffix_text=".com",
+    suffix_icon=(ft.Text(".com")),
     helper_text="Máximo 50 caracteres",
     error_text="Campo obligatorio",
     password=False,
